@@ -36,7 +36,7 @@ _DESCRIPTION = (
     "Automatic diagnosis of training runs from their logs: divergence, loss spikes, "
     "overfitting, LR and throughput problems. Sample reports on retained training histories."
 )
-_OG_IMAGE = "https://raw.githubusercontent.com/antonsoo/trainspotter/main/docs/assets/og.png"
+_OG_IMAGE = "https://raw.githubusercontent.com/anthonymerx/trainspotter/main/docs/assets/og.png"
 EXAMPLES_DIR = REPO_ROOT / "examples"
 
 
@@ -240,7 +240,7 @@ def build_index(rows: list[tuple[ExampleMeta, dict[str, int]]], generated: str) 
 <meta property="og:type" content="website">
 <meta property="og:title" content="trainspotter · sample training reports">
 <meta property="og:description" content="{_DESCRIPTION}">
-<meta property="og:url" content="https://antonsoo.github.io/trainspotter/">
+<meta property="og:url" content="https://anthonymerx.github.io/trainspotter/">
 <meta property="og:image" content="{_OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -262,7 +262,7 @@ def build_index(rows: list[tuple[ExampleMeta, dict[str, int]]], generated: str) 
   </main>
   <footer>
     <span>Built {html.escape(generated)} &middot;
-    <a href="https://github.com/antonsoo/trainspotter">source</a></span>
+    <a href="https://github.com/anthonymerx/trainspotter">source</a></span>
   </footer>
 </div>
 </body>
@@ -347,7 +347,7 @@ def main() -> None:
             f'<p><a download="{html.escape(src.name)}" '
             f'href="data:{mime};base64,{encoded}">Download the input log</a> | '
             '<a '
-            f'href="https://github.com/antonsoo/trainspotter/blob/main/{html.escape(method)}">'
+            f'href="https://github.com/anthonymerx/trainspotter/blob/main/{html.escape(method)}">'
             'Capture method and limits</a></p></section>'
         )
         assert page.count("<main>") == 1
