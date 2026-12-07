@@ -20,7 +20,7 @@ trainspotter analyze studies/mlflow-native/fixtures/mlflow-3.17.1/mlflow.db --ru
 Open `mlflow-report.html` from disk. It identifies the selected run, lists the
 other run IDs, retains metric names and diagnostic evidence, and offers SVG
 chart downloads. Neither the report nor its charts need a server. The
-[public sample](https://antonsoo.github.io/trainspotter/mlflow-slowdown.html)
+[public sample](https://anthonymerx.github.io/trainspotter/mlflow-slowdown.html)
 also contains a download of the exact eight-run SQLite input.
 
 For your own database, replace the path and `--run` value. Selection accepts an

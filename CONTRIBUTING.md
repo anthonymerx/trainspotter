@@ -6,7 +6,7 @@ welcome.
 ## Setup
 
 ```bash
-git clone https://github.com/antonsoo/trainspotter.git
+git clone https://github.com/anthonymerx/trainspotter.git
 cd trainspotter
 uv sync --all-extras --dev
 ```

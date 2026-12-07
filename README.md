@@ -6,7 +6,7 @@ Automatic diagnosis of loss curves and training logs.
 [![PyPI](https://img.shields.io/pypi/v/trainspotter)](https://pypi.org/project/trainspotter/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
-[![Live demo](https://img.shields.io/badge/live%20demo-sample%20reports-4fc3f7)](https://antonsoo.github.io/trainspotter/)
+[![Live demo](https://img.shields.io/badge/live%20demo-sample%20reports-4fc3f7)](https://anthonymerx.github.io/trainspotter/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-workbench-ffd21e)](https://huggingface.co/spaces/tonymerx/trainspotter)
 
 Point trainspotter at a Trainer checkpoint, TensorBoard log directory, local
@@ -27,7 +27,7 @@ keeps the observed readings, off-scale values and finding ranges together.
 Build a report with the current source behavior:
 
 ```bash
-git clone --depth 1 https://github.com/antonsoo/trainspotter && cd trainspotter
+git clone --depth 1 https://github.com/anthonymerx/trainspotter && cd trainspotter
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install .
@@ -595,4 +595,4 @@ Issues and PRs are welcome -- see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>
