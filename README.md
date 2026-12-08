@@ -591,7 +591,7 @@ Issues and PRs are welcome -- see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE) &copy; 2026 Anthony Mercer
+[MIT](LICENSE) &copy; 2026-2027 Anthony Mercer
 
 ---
 

@@ -16,7 +16,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--build", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--base", default="https://antonsoo.github.io/trainspotter/")
+    parser.add_argument("--base", default="https://anthonymerx.github.io/trainspotter/")
     args = parser.parse_args()
     expected = [(path.name, path.read_bytes()) for path in sorted(args.build.glob("*.html"))]
     expected.append(("", (args.build / "index.html").read_bytes()))

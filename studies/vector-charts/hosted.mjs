@@ -7,7 +7,7 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chromium, firefox } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
-const [site, outputArg, base = 'https://antonsoo.github.io/trainspotter/'] = process.argv.slice(2);
+const [site, outputArg, base = 'https://anthonymerx.github.io/trainspotter/'] = process.argv.slice(2);
 assert.ok(site && outputArg, 'SITE_DIR OUTPUT_DIR [BASE_URL]');
 const output = resolve(outputArg); await mkdir(output, { recursive: true });
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
